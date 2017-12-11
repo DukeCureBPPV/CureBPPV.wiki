@@ -1,0 +1,4 @@
+Things discussed in today's meeting:
+*  For the client's feedback on current app text contents, we told the client that we want to integrate some text instructions into one scrollable page, with each paragraph showing out one time. In this case, users won't have to click for next page for many times before actually start The client agreed with this proposal, as long as the texts are large enough to read.
+* We proposed an Apple developer function which allows for only invited users to use the app from the App Store. The client will know more about if the apple developer account of Duke Hospital has this function. If not, we would use the password login for testing.
+* We asked if the client has any preference for the app's color scheme. She said she would ask one of her coworker who has some experience with developing apps targeting at elder people.
